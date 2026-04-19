@@ -7,3 +7,4 @@ This repository consist of 10 Javascript project each of different level Startin
 
 
 1. TODO APPLICATION
+2. Quiz Application
